@@ -1,0 +1,15 @@
+﻿@using MVC_Intro.Models
+@model Product
+
+<div class="container">
+    <div class="row">
+        <div class="col-6">
+            <img class="cake-img rounded-3" src="@Model.ImageUrl" alt="@Model.Name" />
+        </div>
+        <div class="col-6">
+            <h2 class="fw-bold fs-1 mt-5">@Model.Name</h2>
+            <span>@Model.Category</span>
+            <p>@Model.Price</p>
+        </div>
+    </div>
+</div>

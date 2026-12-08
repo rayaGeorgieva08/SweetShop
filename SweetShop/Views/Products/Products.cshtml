@@ -1,0 +1,29 @@
+﻿@using MVC_Intro.Models
+@{
+	ViewData["Title"] = "Торти";
+}
+@model List<Product>
+
+
+<div class="bg-image rounded img-fluid">
+    <div class="backdrop rounded"></div>
+</div>
+
+<div class="d-grid grid-cols-3">
+
+    @foreach(Product product in Model)
+    {
+      
+        <a a asp-controller="Products" asp-action="ProductDetails" asp-route-id="@product.Id" class="card m-3" style="text-decoration: none">
+            <img class="card product-img mx-auto" src="@product.ImageUrl" />
+            <div class="card-body p-3 d-flex align-items-center justify-content-center flex-column">
+                <h4 class="card-title">@product.Name</h4>
+                <span>@product.Price €</span>
+                <button class="order-btn">Поръчай</button>
+            </div>
+   
+        </a>
+        
+    }
+
+</div>

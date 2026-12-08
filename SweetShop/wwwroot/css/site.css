@@ -1,0 +1,106 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+.bento-btn {
+    background-color: rgb(255 138 159);
+    color: white;
+    border: 1px solid rgb(255 138 159);
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+    width: 10em;
+    height: 3em;
+}
+
+.bento-btn:hover {
+    background-color: transparent;
+    color: rgb(255 138 159);
+}
+
+.bento-logo {
+   
+    height: 4em;
+}
+
+.grid-cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.grid-cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.order-btn {
+    background-color: #00BAB4;
+    color: white;
+    border: 1px solid #00BAB4;
+    border-radius: 30px;
+    transition: background-color 0.3s ease;
+    padding: 0.35em;
+    text-align:center;
+}
+
+.order-btn:hover {
+    background-color: transparent;
+    color: #00BAB4;
+    
+}
+.bg-image {
+    background-image: url("https://sladkarnicastenata.com/wp-content/uploads/2024/02/standartni.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 300px; /* adjust as needed */
+}
+
+.backdrop {
+    width: 100%;
+    height: 100%;
+    background: rgb(0 0 0 / 40%);
+}
+
+.underline-hover {
+    text-decoration: none;
+    border-bottom: none;
+}
+
+
+.underline-hover:hover {
+    border-bottom: 2px solid rgb(255 138 159) !important;
+}
+.underline-hover:focus {
+    border-bottom: 2px solid rgb(255 138 159) !important;
+}
+.cake-img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
